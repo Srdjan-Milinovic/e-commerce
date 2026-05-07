@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <title>Comy House - Cart</title>
+</head>
+<body class="cart-page">
+
+    <header class="main-header navbar-expand-md navbar-light">
+    <div class="header-container">
+        <a class="logo" href="/html/main.html">
+            <img src="/images/logo.svg" alt="logo">
+        </a>
+
+        <div class="collapse navbar-collapse" id="myNav">
+            <ul class="nav-list">
+                <li><a href="/html/main.html">Home</a></li>
+                <li><a href="/html/main.html#about">About</a></li>
+                <li><a href="/html/product.html">Products</a></li>
+                <li><a class="active" href="/html/cart.html">Cart</a></li>
+                <li><a href="/html/main.html#reviews">Reviews</a></li>
+                <li><a href="/html/main.html#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="header-actions">
+            <a href="/html/cart.html" class="cart-link">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="js-cart-count">0</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNav">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div class="cart-container">
+    <h1 class="heading">Cart</h1>
+    <div class="cart-main">
+        <div class="cart-list">
+        </div>
+        <div class="cart-summary">
+            <p>Delivery Fee: <span class="delivery-price">5</span>$</p>
+            <h2>Total:<span class="total-price">0</span> $</h2>
+        </div>
+        <form id="delivery-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+        
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +381 60 123 456" required>
+            </div>
+        
+            <div class="form-group">
+                <label for="address">Delivery Address</label>
+                <input type="text" id="address" name="address" placeholder="Street, City, ZIP code" required>
+            </div>
+        
+            <button type="submit" class="order-btn custom-btn">Confirm Order</button>
+        </form>
+    </div>
+</div>
+
+<div class="modal-container">
+    <div class="modal-text"></div>
+    <button class="close-btn custom-btn">Close</button>
+</div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

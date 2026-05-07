@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Queen panel bed",
+    "price": 10.99,
+    "photo": "/images/product-1.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "King panel bed",
+    "price": 12.99,
+    "photo": "/images/product-2.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Single panel bed",
+    "price": 12.99,
+    "photo": "/images/product-3.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Twin panel bed",
+    "price": 22.99,
+    "photo": "/images/product-4.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Fridge",
+    "price": 88.99,
+    "photo": "/images/product-5.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Dresser",
+    "price": 32.99,
+    "photo": "/images/product-6.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Couch",
+    "price": 45.99,
+    "photo": "/images/product-7.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Table",
+    "price": 33.99,
+    "photo": "/images/product-8.jpeg"
+  }
+]
